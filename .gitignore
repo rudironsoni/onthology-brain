@@ -1,0 +1,5 @@
+# Local code-graph index and machine-specific agent settings.
+.tokensave/
+.claude/settings.local.json
+__pycache__/
+*.pyc
